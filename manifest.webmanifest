@@ -1,7 +1,7 @@
 {
  "id": "./",
- "name": "Borç defteri",
- "short_name": "Borç defteri",
+ "name": "Cüzdanım",
+ "short_name": "Cüzdanım",
  "lang": "tr",
  "start_url": "./",
  "scope": "./",
